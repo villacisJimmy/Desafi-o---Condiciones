@@ -1,0 +1,18 @@
+.borde-activo {
+    border: 2px solid red;
+}
+
+img {
+    width: 300px;
+    height: max-content;
+}
+
+.container {
+    columns: 3;
+}
+
+#btn-verificar{
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+}
